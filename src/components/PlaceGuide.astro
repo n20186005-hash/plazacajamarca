@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from './Header.astro';
+import Footer from './Footer.astro';
+import CookieBanner from './CookieBanner.astro';
+import places from '../data/places.json';
+interface Props { place: typeof places[number]; lang: 'en'|'es' }
+const {place,lang}=Astro.props;
+const es=lang==='es';
+const copy=place[lang];
+const root=es?'/':'/en/';
+const prefix=es?'/lugares-cercanos/':'/en/nearby/';
+const alternatePath=(es?'/en/nearby/':'/lugares-cercanos/')+place.slug+'/';
+const map='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([place.name,place.locality,'Cajamarca','Perú'].join(', '));
+const title=place.name+' · '+(es?'Visita desde Cajamarca':'Visiting from Cajamarca');
+const related=places.filter(p=>p.area===place.area && p.slug!==place.slug).slice(0,3);
+const url=new URL(prefix+place.slug+'/',Astro.site);
+const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:place.name,description:copy.overview,url:url.href,hasMap:map,address:{'@type':'PostalAddress',addressLocality:place.locality,addressRegion:'Cajamarca',addressCountry:'PE'},...(place.image?{image:new URL(place.image,Astro.site).href}:{})};
+const breadcrumbs={'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:es?'Excursiones desde Cajamarca':'Excursions from Cajamarca',item:new URL(root+'#excursiones',Astro.site).href},{'@type':'ListItem',position:2,name:place.name,item:url.href}]};
+---
+<BaseLayout {title} description={copy.overview} {lang} {alternatePath} structuredData={[schema,breadcrumbs]} socialImage={place.image} socialImageAlt={place.name}>
+  <Header {lang} {alternatePath} homePath={root}/>
+  <main class="guide">
+    <nav class="crumb"><a href={root+'#excursiones'}>{es?'Excursiones desde Cajamarca':'Excursions from Cajamarca'}</a> / {place.area}</nav>
+    <header class:list={['intro',{'with-photo':place.image}]}>
+      <div class="lead"><p class="eyebrow">{place.locality} · Perú</p><h1>{place.name}</h1><p>{copy.overview}</p><a class="seal-button" href={map}>{es?'Mapa de':'Map of'} {place.name} ↗</a></div>
+      {place.image && <figure><img src={place.image} alt={place.name+' · '+place.locality} fetchpriority="high"/><figcaption><a href={place.photoSource}>{es?'Fotografía y ficha':'Photograph and site record'} · {place.photoCredit}</a></figcaption></figure>}
+    </header>
+    <section class="management"><p class="eyebrow">{es?'Patrimonio y acceso':'Heritage and access'}</p><h2>{es?'Quién cuida el lugar':'Who looks after the site'}</h2><p>{copy.management}</p></section>
+    <div class="details"><section><h2>{es?'Cómo llegar y qué observar':'Getting there and what to look for'}</h2><p>{copy.route}</p></section>
+    <section><h2>{es?'Antes de salir':'Before you set out'}</h2><details open><summary>{copy.question}</summary><p>{copy.answer}</p></details></section></div>
+    <section class="references"><h2>{es?'Información del lugar':'Site information'}</h2>
+      <a href={place.source}>{es?'Consultar la ficha de':'Read the visitor record for'} {place.name} ↗</a>
+      {place.inventory && place.inventory!==place.source && <a href={place.inventory}>MINCETUR · {es?'Inventario turístico':'Tourism inventory'} ↗</a>}
+    </section>
+    <aside><h2>{es?'Continúe el recorrido':'Continue exploring'}</h2>{related.map(p=><a href={prefix+p.slug+'/'}>{p.name}</a>)}<a href={root+'#excursiones'}>{es?'Ver todos los paseos':'Browse all walks and excursions'} →</a></aside>
+  </main>
+  <Footer {lang} homePath={root}/><CookieBanner {lang}/>
+</BaseLayout>
+<style>
+.guide{max-width:78rem;margin:auto;padding:1.2rem clamp(1rem,4vw,3.5rem) 4rem;color:#342820}
+.crumb{font-size:.88rem;margin:1rem 0 2rem}.crumb a,.references a,aside a,figcaption a{color:#723d29;text-decoration:underline;text-underline-offset:.2em}
+.intro{background:#f2e8d8;display:grid;border-top:4px solid #ac4829}.intro.with-photo{grid-template-columns:1fr 1fr}.lead{padding:clamp(1.35rem,4.5vw,3.8rem);align-self:center}
+.guide h1,.guide h2{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.05}.guide h1{font-size:clamp(2.25rem,4.5vw,4.25rem);margin:.65rem 0 1rem}.guide h2{font-size:clamp(1.7rem,3vw,2.65rem);margin:.55rem 0 .8rem}
+.guide p:not(.eyebrow){line-height:1.65;max-width:72ch}.lead .seal-button{margin-top:.8rem}
+figure{margin:0;display:flex;flex-direction:column;background:#e5d8c5}figure img{width:100%;height:clamp(15rem,28vw,24rem);object-fit:cover;flex:1}figcaption{font-size:.78rem;padding:.4rem .7rem}
+.management{padding:2rem 0;border-bottom:1px solid #cfbda7}.details{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(1.3rem,4vw,4rem);margin:2.5rem 0}
+details{border-bottom:1px solid #cbb49e;padding:.6rem 0}summary{font-weight:bold;cursor:pointer}.references a,aside a{display:block;margin:.5rem 0}
+aside{background:#f2e8d8;padding:1.5rem;margin-top:2.5rem}
+@media(max-width:700px){.intro.with-photo,.details{grid-template-columns:1fr}figure img{height:15rem;flex:none}}
+</style>

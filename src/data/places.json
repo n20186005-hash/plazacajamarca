@@ -1,0 +1,777 @@
+[
+  {
+    "slug": "santuario-de-la-dolorosa",
+    "name": "Santuario de la Dolorosa",
+    "locality": "Cajamarca",
+    "area": "Cajamarca",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/53",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=6406",
+    "image": "/images/places/53.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/53",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "La capilla ocupa el costado derecho de San Francisco. La talla en piedra continúa por las cornisas y el techo del presbiterio.",
+      "route": "Desde la plaza, mire primero el frente de San Francisco y busque la entrada lateral. Si se celebra misa, reserve la visita interior para después.",
+      "management": "Los franciscanos de la Provincia Misionera de San Francisco Solano atienden este santuario de culto.",
+      "question": "¿Dónde distingo el santuario del templo mayor?",
+      "answer": "Frente a la iglesia, busque el acceso de la derecha. Los horarios litúrgicos condicionan la entrada."
+    },
+    "en": {
+      "overview": "The chapel stands on the right side of San Francisco. The carved stonework runs from the cornices up into the sanctuary ceiling.",
+      "route": "From the square, face San Francisco and look for the side entrance. If Mass is under way, return for the interior afterwards.",
+      "management": "The Franciscan friars of the San Francisco Solano missionary province care for this active sanctuary.",
+      "question": "Where can I tell the shrine apart from the main church?",
+      "answer": "Facing the church, look for the right-hand entrance. Services govern when the chapel can be visited."
+    }
+  },
+  {
+    "slug": "museo-de-arte-religioso-del-convento-de-san-francisco",
+    "name": "Museo de Arte Religioso del Convento de San Francisco",
+    "locality": "Cajamarca",
+    "area": "Cajamarca",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/54",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2295",
+    "image": "/images/places/54.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/54",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "Las salas rodean el claustro franciscano. Los lienzos permiten comparar talleres de Cusco, de la costa y de Cajamarca junto a objetos de uso litúrgico.",
+      "route": "En la puerta del convento pregunte por el museo. Rodee el patio y compare dos pinturas de distinta procedencia antes de regresar al templo.",
+      "management": "El convento franciscano custodia la colección. La entrada al museo se consulta aparte del acceso a la iglesia.",
+      "question": "¿Puedo fotografiar los lienzos?",
+      "answer": "Consulte en el museo antes de usar la cámara. Para una vista general, el claustro permite incluir varias salas en un mismo encuadre."
+    },
+    "en": {
+      "overview": "The galleries line the Franciscan cloister. Paintings from Cusco, the coast and Cajamarca hang alongside objects once used in worship.",
+      "route": "Ask for the museum at the convent door. Walk around the courtyard and compare two paintings from different schools before returning to the church.",
+      "management": "The Franciscan convent looks after the collection. Ask separately about admission to the museum and to the church.",
+      "question": "May I photograph the paintings?",
+      "answer": "Ask at the museum before using a camera. From the cloister you can frame several gallery entrances together."
+    }
+  },
+  {
+    "slug": "iglesia-y-convento-de-la-recoleta",
+    "name": "Iglesia y Convento de La Recoleta",
+    "locality": "Cajamarca",
+    "area": "Cajamarca",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/55",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2427",
+    "image": "/images/places/55.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/55",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "El conjunto del siglo XVII combina ladrillo y piedra. Dos espadañas recortan la silueta de la iglesia y dejan ver las campanas.",
+      "route": "Llegue a pie o en taxi desde la plaza. Desde la acera opuesta encuadre las espadañas y luego acérquese al retablo de la portada.",
+      "management": "El inventario de MINCETUR identifica a la Diócesis de Cajamarca como administradora. La iglesia sigue vinculada al culto.",
+      "question": "¿Qué parte se ve desde la calle?",
+      "answer": "La portada y sus campanas quedan a la vista desde el exterior, incluso si la nave está cerrada."
+    },
+    "en": {
+      "overview": "This seventeenth-century complex combines brick and stone. Twin bell gables break the church skyline and expose the bells.",
+      "route": "Walk or take a taxi from the square. Frame both bell gables from the opposite pavement before approaching the carved doorway.",
+      "management": "MINCETUR lists the Diocese of Cajamarca as administrator. The church remains a place of worship.",
+      "question": "What can I see from the street?",
+      "answer": "The doorway and bells can be seen from outside even when the nave is closed."
+    }
+  },
+  {
+    "slug": "iglesia-y-convento-de-las-monjas-concepcionistas-descalzas",
+    "name": "Iglesia y Convento de las Monjas Concepcionistas Descalzas",
+    "locality": "Cajamarca",
+    "area": "Cajamarca",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/56",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=1849",
+    "image": "/images/places/56.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/56",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "La comunidad concepcionista vive en clausura. Entre las imágenes del templo destaca el Jesús Nazareno; el claustro pertenece a la vida cotidiana de las religiosas.",
+      "route": "Recorra el frente desde la vía pública y consulte el acceso al templo en su puerta. El patio conventual queda fuera del paseo.",
+      "management": "La Orden de la Inmaculada Concepción ocupa y custodia el monasterio. Respete la separación entre el templo y las dependencias de clausura.",
+      "question": "¿Se visita el patio de las monjas?",
+      "answer": "El patio forma parte de la clausura. Pregunte por el horario del templo para ver sus imágenes religiosas."
+    },
+    "en": {
+      "overview": "The Conceptionist sisters live in enclosure. Among the church images is a figure of Jesus of Nazareth. The cloister forms part of the sisters’ living quarters.",
+      "route": "Follow the façade along the public street and ask at the church entrance about visiting. Leave the convent courtyard outside your route.",
+      "management": "The Order of the Immaculate Conception occupies and cares for the monastery. Respect the boundary between the church and the enclosed residential quarters.",
+      "question": "Can visitors see the nuns’ courtyard?",
+      "answer": "The courtyard is part of the enclosure. Ask about church hours if you wish to see its religious images."
+    }
+  },
+  {
+    "slug": "complejo-arqueologico-kuntur-wasi",
+    "name": "Complejo Arqueológico Kuntur Wasi",
+    "locality": "San Pablo",
+    "area": "San Pablo",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/6",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=675",
+    "image": "/images/places/6.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/6",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "Las plataformas escalonadas sostienen plazas ceremoniales anteriores a los incas. Desde un nivel superior se entiende la relación entre los patios y sus muros de piedra.",
+      "route": "Organice el traslado desde San Pablo por el camino afirmado. Siga los pasos habilitados entre terrazas y combine el recorrido con el museo de sitio.",
+      "management": "El conjunto forma parte del patrimonio arqueológico peruano. Compruebe en el control de acceso quién atiende el recorrido y qué terrazas están habilitadas.",
+      "question": "¿El yacimiento y el museo son la misma parada?",
+      "answer": "Son dos visitas distintas. Reserve tiempo para los desniveles del complejo además del recorrido interior del museo."
+    },
+    "en": {
+      "overview": "Stepped platforms support ceremonial courts that predate the Incas. From an upper terrace you can trace the relationship between courtyards and stone retaining walls.",
+      "route": "Arrange transport from San Pablo along the unsealed approach. Follow the designated steps between terraces and pair the walk with the site museum.",
+      "management": "The complex belongs to Peru’s archaeological heritage. Ask at the site entrance who oversees visits and which terraces are open.",
+      "question": "Are the ruins and the museum the same stop?",
+      "answer": "They are separate visits. Allow time for changes of level at the archaeological site as well as the indoor museum circuit."
+    }
+  },
+  {
+    "slug": "museo-de-sitio-kuntur-wasi",
+    "name": "Museo de Sitio Kuntur Wasi",
+    "locality": "San Pablo",
+    "area": "San Pablo",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/7",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=656",
+    "image": "/images/places/7.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/7",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "Abrió en 1995 con participación local y de la misión arqueológica japonesa. La exposición reúne metal, textiles y cerámica recuperados en las excavaciones.",
+      "route": "Desde San Pablo llegue en transporte local al museo. Vea primero el contexto de los entierros y luego suba al yacimiento para reconocer las plataformas.",
+      "management": "La Asociación Cultural Kuntur Wasi participa en la gestión del museo a través de su consejo de administración, según el inventario de MINCETUR.",
+      "question": "¿Qué conviene ver antes de subir al sitio?",
+      "answer": "Busque los paneles sobre las excavaciones y los contextos funerarios. Ayudan a interpretar las plataformas incluso cuando solo se conservan sus cimientos."
+    },
+    "en": {
+      "overview": "The museum opened in 1995 with local involvement and support from the Japanese archaeological mission. Its displays bring together metalwork, textiles and excavated pottery.",
+      "route": "Take local transport from San Pablo to the museum. Explore the burial context in the galleries before going up to identify the platforms at the site.",
+      "management": "According to MINCETUR, the Asociación Cultural Kuntur Wasi manages museum activities through its administrative council.",
+      "question": "What should I see before walking up to the site?",
+      "answer": "Find the displays on excavation and burial contexts. They help explain the platforms even where only foundations survive."
+    }
+  },
+  {
+    "slug": "monumento-a-los-heroes-de-la-batalla-de-san-pablo",
+    "name": "Monumento a los Héroes de la Batalla de San Pablo",
+    "locality": "San Pablo",
+    "area": "San Pablo",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/8",
+    "inventory": "",
+    "image": "/images/places/8.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/8",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "Al pie del cerro El Montón, un obelisco recuerda la batalla del 13 de julio de 1882. El relieve del cerro permite situar el monumento en el paisaje histórico.",
+      "route": "Desde San Pablo continúe a pie hasta la base del monumento. Lea las inscripciones y retroceda para incluir la ladera en la fotografía.",
+      "management": "Es un memorial cívico. Consulte en la Municipalidad Provincial de San Pablo quién atiende el monumento y si hay ceremonias previstas.",
+      "question": "¿Se combina con Kuntur Wasi a pie?",
+      "answer": "El monumento forma parte de la visita urbana de San Pablo. Para Kuntur Wasi organice como tramo aparte el desplazamiento al sitio arqueológico."
+    },
+    "en": {
+      "overview": "At the foot of Cerro El Montón, a stone obelisk commemorates the battle of 13 July 1882. The hill places the monument in the landscape of the battlefield.",
+      "route": "Walk from San Pablo to the base. Read the inscriptions, then step back to include the hillside behind the obelisk.",
+      "management": "This is a civic memorial. The provincial municipality in San Pablo is the local contact for the current custodian and any scheduled commemorations.",
+      "question": "Can I walk here as part of the Kuntur Wasi visit?",
+      "answer": "The monument fits the town walk in San Pablo. Arrange the trip to the Kuntur Wasi archaeological site as a separate leg."
+    }
+  },
+  {
+    "slug": "ventanillas-de-cuzcuden",
+    "name": "Ventanillas de Cuzcudén",
+    "locality": "Mangallpa, San Pablo",
+    "area": "San Pablo",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/69",
+    "inventory": "",
+    "image": "/images/places/69.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/69",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "Los nichos funerarios están excavados directamente en un frente de roca. La comunidad de Mangallpa también es conocida por sus vasijas de uso doméstico.",
+      "route": "Sitúe primero el centro poblado de Cuzcudén o Mangallpa. Pida allí la entrada al cerro San José y observe los nichos de frente sin trepar a las cavidades.",
+      "management": "Los nichos se encuentran en el entorno de la comunidad de Mangallpa. Verifique allí con la autoridad comunal quién acompaña el acceso al patrimonio arqueológico.",
+      "question": "¿Es el mismo conjunto que las Ventanillas de Otuzco?",
+      "answer": "Cuzcudén se visita desde San Pablo. Use Mangallpa como referencia para distinguirlo del conjunto del distrito de Baños del Inca."
+    },
+    "en": {
+      "overview": "Burial niches are cut straight into a rock face. The village of Mangallpa is also known for pottery made for household use.",
+      "route": "Locate the village of Cuzcudén, also called Mangallpa. Ask there for the approach to Cerro San José and view the niches head-on from below.",
+      "management": "The niches lie in the landscape of the Mangallpa community. Ask the community authority who currently oversees access to the archaeological remains.",
+      "question": "Is this the same site as Ventanillas de Otuzco?",
+      "answer": "Cuzcudén is reached from San Pablo. Use Mangallpa as your reference to distinguish it from the site in the Baños del Inca district."
+    }
+  },
+  {
+    "slug": "capilla-san-juan",
+    "name": "Capilla San Juan",
+    "locality": "San Pablo",
+    "area": "San Pablo",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/70",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=3890",
+    "image": "/images/places/70.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/70",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "Una ermita del siglo XIX dio nombre al barrio alto de San Juan. La capilla conserva la devoción local a San Juan Bautista, celebrado en junio.",
+      "route": "Suba por las calles del barrio desde el centro de San Pablo. Haga la foto del exterior antes de consultar si puede entrar.",
+      "management": "La administración parroquial coordina el uso religioso de la capilla. La plazuela exterior ofrece una alternativa si está cerrada.",
+      "question": "¿Por qué se llama San Juan el barrio?",
+      "answer": "El nombre recuerda la antigua ermita dedicada a San Juan Bautista que dio origen al núcleo de devoción en la parte alta."
+    },
+    "en": {
+      "overview": "A nineteenth-century hermitage gave the upper San Juan neighbourhood its name. The chapel remains a focus of devotion to John the Baptist, celebrated in June.",
+      "route": "Walk uphill from central San Pablo through the neighbourhood. Take the exterior photograph before asking whether the chapel is open.",
+      "management": "The parish administration coordinates religious use of the chapel. Its small square offers an exterior view when the door is closed.",
+      "question": "Why is the neighbourhood called San Juan?",
+      "answer": "The name recalls the earlier hermitage of John the Baptist that established a devotional centre in the upper town."
+    }
+  },
+  {
+    "slug": "cascadas-de-cochecorral",
+    "name": "Cascadas de Cochecorral",
+    "locality": "Cajabamba",
+    "area": "Cajabamba",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/9",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2344",
+    "image": "/images/places/9.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/9",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "El agua que baja de La Chira corre por una sucesión de gradas de roca. La forma ancha y baja de las caídas se aprecia mejor de perfil.",
+      "route": "Organice ida y vuelta desde Cajabamba. Busque un punto seco en la orilla para seguir visualmente las gradas sin cruzar la corriente.",
+      "management": "MINCETUR registra a la Comunidad Campesina Migma como administradora de las cascadas. Consulte con la comunidad antes de seguir senderos rurales.",
+      "question": "¿Qué distingue estas cascadas de una caída vertical?",
+      "answer": "El agua se reparte en sucesivos escalones de caliza. Un encuadre lateral permite ver más de una caída a la vez."
+    },
+    "en": {
+      "overview": "Water from La Chira runs down a series of rock shelves. A side view reveals the broad, low steps that distinguish these falls.",
+      "route": "Arrange a return ride from Cajabamba. Follow the line of rock shelves from a dry bank without crossing the flow.",
+      "management": "MINCETUR records the Migma farming community as administrator of the falls. Consult the community before following rural trails.",
+      "question": "How do these falls differ from a single plunge?",
+      "answer": "The water spreads over successive limestone steps. A side-on view can include several cascades in the same frame."
+    }
+  },
+  {
+    "slug": "laguna-el-ponte",
+    "name": "Laguna El Ponte",
+    "locality": "Cajabamba",
+    "area": "Cajabamba",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/11",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2338",
+    "image": "/images/places/11.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/11",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "La laguna tiene contorno redondeado, aguas verdosas y franjas de totora que sirven de refugio a aves acuáticas.",
+      "route": "Consulte en Cajabamba qué vehículo hacia San Marcos pasa por El Ponte. Desde un acceso autorizado a la orilla, mire entre los claros del totoral.",
+      "management": "La laguna limita con terrenos de cultivo. Compruebe en el acceso quién mantiene el paso y evite atravesar las chacras sin permiso.",
+      "question": "¿Dónde conviene observar las aves?",
+      "answer": "El límite entre la totora y el agua abierta permite observar patos sin entrar en los juncos."
+    },
+    "en": {
+      "overview": "This rounded lake has greenish water and reed beds that shelter waterbirds.",
+      "route": "In Cajabamba ask which San Marcos-bound service passes El Ponte. Use an established shore access to look through gaps in the reeds.",
+      "management": "Cultivated fields border the lake. Check who maintains the approach and get permission before crossing any farmland.",
+      "question": "Where should I watch for birds?",
+      "answer": "Watch the boundary between reeds and open water for ducks without entering the vegetation."
+    }
+  },
+  {
+    "slug": "laguna-de-quengococha",
+    "name": "Laguna de Quengococha",
+    "locality": "Migma, Cajabamba",
+    "area": "Cajabamba",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/12",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=662",
+    "image": "/images/places/12.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/12",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "A los pies del cerro El Alto, el lago dibuja un contorno sinuoso. Su cuenca aporta agua a Cajabamba y forma parte de las tierras de la comunidad de Migma.",
+      "route": "Coordine un vehículo hacia Migma y pregunte por la llegada permitida a la laguna. Observe la curva de la costa desde terreno alto.",
+      "management": "La cuenca está en territorio de la Comunidad Campesina de Migma. La comunidad es el punto de consulta para el paso por sus tierras.",
+      "question": "¿Hay que ir al mismo embarcadero que en Namora?",
+      "answer": "Quengococha se visita desde Cajabamba y Migma. La laguna San Nicolás de Namora corresponde a otro corredor."
+    },
+    "en": {
+      "overview": "Below Cerro El Alto the lake bends along an irregular shoreline. Its catchment supplies water to Cajabamba and lies in the lands of the Migma community.",
+      "route": "Arrange a vehicle to Migma and ask which lake approach is open. Look down from higher ground to follow the curve of the shore.",
+      "management": "The catchment lies on the lands of the Migma farming community. Consult the community about crossing its land.",
+      "question": "Do I use the same boat landing as in Namora?",
+      "answer": "Quengococha is reached from Cajabamba and Migma. San Nicolás lake in Namora is on a different route."
+    }
+  },
+  {
+    "slug": "pena-del-olvido",
+    "name": "Peña del Olvido",
+    "locality": "Barrio Santa Ana, Cajabamba",
+    "area": "Cajabamba",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/66",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12856",
+    "image": "/images/places/66.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/66",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "Este mirador sobre el barranco está ligado a relatos locales de amor y desengaño. Desde el barrio Santa Ana se alcanza un paisaje muy distinto al de la plaza mayor.",
+      "route": "Camine desde la plaza de Cajabamba por Santa Ana. Componga la vista desde la parte interior del mirador, dejando libre el paso.",
+      "management": "La Municipalidad Provincial de Cajabamba figura como administradora del mirador en el inventario turístico nacional.",
+      "question": "¿Hace falta un coche desde la plaza?",
+      "answer": "El acceso urbano por Santa Ana se presta a un paseo desde la plaza. Confirme el último tramo para evitar desvíos hacia el borde del barranco."
+    },
+    "en": {
+      "overview": "This cliff lookout features in local stories of love and loss. It opens onto a landscape quite different from Cajabamba’s main square.",
+      "route": "Walk from Cajabamba’s square through Santa Ana. Compose the view from inside the lookout, leaving the walkway clear.",
+      "management": "Peru’s tourism inventory identifies the Cajabamba provincial municipality as the lookout’s administrator.",
+      "question": "Do I need a car from the square?",
+      "answer": "The town approach through Santa Ana makes this a walk from the square. Check the final turn to avoid paths leading to the cliff edge."
+    }
+  },
+  {
+    "slug": "templo-de-san-nicolas-de-tolentino",
+    "name": "Templo de San Nicolás de Tolentino",
+    "locality": "Plaza Mayor, Cajabamba",
+    "area": "Cajabamba",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/67",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=11974",
+    "image": "/images/places/67.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/67",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "En el frente del templo, dos campanarios enmarcan el reloj del cuerpo central. Las divisiones verticales ordenan los arcos, rosetones y puertas.",
+      "route": "Empiece en la plaza mayor de Cajabamba con una vista frontal. Acérquese después a uno de los lados para fotografiar una torre y el perfil del tejado.",
+      "management": "La parroquia local atiende el culto de San Nicolás de Tolentino. Confirme allí los periodos de visita fuera de celebraciones.",
+      "question": "¿Qué detalle ayuda a situar el centro de la fachada?",
+      "answer": "Busque el reloj entre los campanarios y observe desde la plaza cómo se alinea con la puerta central."
+    },
+    "en": {
+      "overview": "Twin bell towers flank a clock in the central section of the church front. Vertical divisions align the arches, rose windows and doors.",
+      "route": "Start with a frontal view from Cajabamba’s main square. Move to one side to photograph a single tower and the roofline.",
+      "management": "The local parish oversees worship dedicated to Saint Nicholas of Tolentino. Check with it about visiting outside services.",
+      "question": "Which detail marks the centre of the façade?",
+      "answer": "Look for the clock between the bell towers and see how it aligns with the central doorway from the square."
+    }
+  },
+  {
+    "slug": "iglesia-matriz-de-san-miguel",
+    "name": "Iglesia Matriz de San Miguel",
+    "locality": "Plaza Mayor, San Miguel de Pallaques",
+    "area": "San Miguel",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/13",
+    "inventory": "",
+    "image": "/images/places/13.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/13",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "El gran templo de adobe domina la plaza con una sola torre. Los contrafuertes laterales muestran cómo se sostienen sus altos muros.",
+      "route": "Llegue primero a San Miguel y siga a pie hasta la plaza. Rodee el exterior para comparar las tres entradas de la fachada con los apoyos del costado.",
+      "management": "Es un templo en uso. La parroquia de San Miguel es el contacto para el culto y las visitas interiores.",
+      "question": "¿Desde dónde se aprecian los muros de adobe?",
+      "answer": "Desde las calles laterales se aprecia la profundidad de los contrafuertes mejor que desde la plaza."
+    },
+    "en": {
+      "overview": "A single tower rises above the main square from this large adobe church. The side buttresses show how the tall walls are supported.",
+      "route": "Travel to San Miguel and continue on foot to its square. Walk around the exterior to compare the three front doors with the side supports.",
+      "management": "This is an active church. The parish in San Miguel is the contact for worship and interior visits.",
+      "question": "Where can I see the adobe walls best?",
+      "answer": "The side streets show the depth of the buttresses more clearly than the main square does."
+    }
+  },
+  {
+    "slug": "fortaleza-el-castillo",
+    "name": "Fortaleza El Castillo",
+    "locality": "San Silvestre de Cochán",
+    "area": "San Miguel",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/17",
+    "inventory": "",
+    "image": "/images/places/17.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/17",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "El sitio de Illapa, también llamado El Castillo, conserva huellas de ocupación anterior a los incas. Su emplazamiento elevado destaca entre las rutas de sierra y costa.",
+      "route": "Desde Cochán pregunte por el acceso local al yacimiento. Observe el terreno desde el camino y evite apoyarse sobre restos de muro.",
+      "management": "Es un lugar arqueológico. La ficha regional no identifica al responsable cotidiano del acceso; consúltelo en San Silvestre de Cochán antes de iniciar el ascenso.",
+      "question": "¿Qué nombre debo dar al buscar el acceso?",
+      "answer": "Pregunte por El Castillo o Illapa en San Silvestre de Cochán. Hay otros cerros llamados El Castillo en la región."
+    },
+    "en": {
+      "overview": "Illapa, also known as El Castillo, preserves evidence of occupation before the Incas. Its elevated position stands out along routes linking mountains and coast.",
+      "route": "In Cochán ask for the local approach to the site. Observe the terrain from the path and keep clear of surviving wall sections.",
+      "management": "This is an archaeological site. The regional record does not identify the daily access operator. Verify this in San Silvestre de Cochán before starting uphill.",
+      "question": "Which name should I use when asking the way?",
+      "answer": "Ask for El Castillo or Illapa in San Silvestre de Cochán. Other hills in the region also use the name El Castillo."
+    }
+  },
+  {
+    "slug": "cataratas-de-condac",
+    "name": "Cataratas de Condac",
+    "locality": "Llapa, San Miguel",
+    "area": "San Miguel",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/18",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2467",
+    "image": "/images/places/18.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/18",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "Las aguas de Condac caen hacia la cuenca del Yanamarca. Las lluvias estacionales cambian el caudal y la visibilidad de las paredes rocosas.",
+      "route": "Coordine movilidad desde Cochán y compruebe el acceso del día antes de salir. Desde suelo firme encuadre la caída junto a su pared rocosa.",
+      "management": "El inventario de MINCETUR registra administración familiar. Consulte en la zona las condiciones del acceso rural antes de entrar.",
+      "question": "¿Puedo contar con el mismo aspecto todo el año?",
+      "answer": "El caudal cambia con las lluvias. Consulte el estado del sendero, especialmente si el río ha crecido."
+    },
+    "en": {
+      "overview": "Water at Condac drops towards the Yanamarca drainage. Seasonal rain alters the flow and how much of the rock face you can see.",
+      "route": "Arrange transport from Cochán and check the day’s access before setting out. Frame the falls with their rock wall from firm ground.",
+      "management": "MINCETUR records family management. Check locally on access across rural land before entering.",
+      "question": "Will the falls look the same throughout the year?",
+      "answer": "Flow changes with rainfall. Ask about trail conditions, especially after the river has risen."
+    }
+  },
+  {
+    "slug": "mirador-la-ermita",
+    "name": "Mirador La Ermita",
+    "locality": "Contumazá",
+    "area": "Contumazá",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/19",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2706",
+    "image": "/images/places/19.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/19",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "La colina se eleva al oeste de Contumazá. Las escalinatas y jardines conducen hasta una vista abierta sobre los tejados.",
+      "route": "Busque el inicio de la escalinata por el antiguo local del colegio Abel Alva. En el ascenso gírese para ver cómo cambia la trama de calles.",
+      "management": "El mirador es un paseo urbano con escalinatas. La municipalidad de Contumazá puede indicar quién mantiene el acceso el día de la visita.",
+      "question": "¿Qué punto de partida distingue este mirador?",
+      "answer": "Busque el antiguo local del colegio Abel Alva al pie del acceso por las gradas."
+    },
+    "en": {
+      "overview": "The hill stands west of Contumazá. A staircase and garden sections lead to an open view across the rooftops.",
+      "route": "Look for the staircase near the former Abel Alva school building. Turn back at the landings to see how the street pattern changes as you climb.",
+      "management": "The lookout is a town walk with a staircase. The municipality in Contumazá can identify who is maintaining access on the day.",
+      "question": "Which landmark identifies the start of the walk?",
+      "answer": "Look for the former Abel Alva school building near the foot of the staircase."
+    }
+  },
+  {
+    "slug": "represa-gallito-ciego",
+    "name": "Represa Gallito Ciego",
+    "locality": "Yonán, Contumazá",
+    "area": "Contumazá",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/20",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=671",
+    "image": "/images/places/20.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/20",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "El embalse forma parte del sistema de riego del valle del Jequetepeque. Su extensa lámina de agua contrasta con las laderas secas.",
+      "route": "Llegue por el corredor de Chilete a Yonán. Pida un mirador habilitado sobre el embalse antes de acercarse a cualquier instalación técnica.",
+      "management": "El Proyecto Especial Jequetepeque Zaña (PEJEZA) gestiona la presa. Consulte los permisos antes de acercarse al campamento o a las instalaciones hidráulicas.",
+      "question": "¿Puedo visitar las instalaciones desde cualquier punto del embalse?",
+      "answer": "Un mirador sobre el agua no autoriza el acceso a la presa. Coordine cualquier visita técnica con PEJEZA."
+    },
+    "en": {
+      "overview": "This reservoir forms part of the Jequetepeque valley irrigation system. The broad surface of the water contrasts with the dry hillsides.",
+      "route": "Approach Yonán along the Chilete corridor. Ask for a public viewpoint above the reservoir before approaching any engineering installations.",
+      "management": "Proyecto Especial Jequetepeque Zaña (PEJEZA) manages the dam. Ask about permission before approaching its camp or engineering facilities.",
+      "question": "Can I visit the installations from any point on the reservoir?",
+      "answer": "A view across the water does not provide access to the dam. Arrange any technical visit with PEJEZA."
+    }
+  },
+  {
+    "slug": "parque-ecoturistico-las-botijas",
+    "name": "Parque Ecoturístico Las Botijas",
+    "locality": "Contumazá",
+    "area": "Contumazá",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/22",
+    "inventory": "https://www.municontumaza.gob.pe/RESOLUCIONES%20DE%20GERENCIA/2025/248.pdf",
+    "image": "/images/places/22.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/22",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "El parque reúne jardines, eucaliptos y una zona de crianza de truchas en un paisaje de peñas. Los estanques permiten observar la relación entre agua y recreación.",
+      "route": "Desde Contumazá consulte por la entrada al parque. Recorra primero los jardines y después los estanques por los senderos habilitados.",
+      "management": "La Municipalidad Provincial de Contumazá documenta trabajos de mantenimiento en Las Botijas. Consulte en el parque quién atiende cada instalación.",
+      "question": "¿Qué recorrido funciona con niños?",
+      "answer": "Empiece por los jardines y consulte qué zonas de los estanques son visitables; el borde del agua requiere supervisión."
+    },
+    "en": {
+      "overview": "Gardens, eucalyptus trees and trout ponds sit among rocky outcrops. The ponds show how water shapes the park’s recreational space.",
+      "route": "Ask in Contumazá for the park entrance. Follow the garden paths first, then visit the ponds along designated walkways.",
+      "management": "The Contumazá provincial municipality documents maintenance work at Las Botijas. Ask at the park who operates each facility.",
+      "question": "Which route works with children?",
+      "answer": "Begin in the gardens and ask which pond areas are open to visitors. Supervise children near the water."
+    }
+  },
+  {
+    "slug": "cataratas-de-huayanay",
+    "name": "Cataratas de Huayanay",
+    "locality": "José Sabogal, San Marcos",
+    "area": "San Marcos",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/37",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=3862",
+    "image": "/images/places/37.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/37",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "El río Huayanay forma estas caídas antes de unirse a la cuenca del Huayobamba. El curso del agua es la mejor referencia para leer el relieve.",
+      "route": "Coordine movilidad en el distrito de José Sabogal para llegar al sendero. Observe desde la margen indicada por los residentes y acuerde la vuelta.",
+      "management": "La catarata pertenece al paisaje rural de José Sabogal. Confirme con la comunidad quién mantiene el sendero y si se necesita acompañamiento.",
+      "question": "¿Hay transporte para la vuelta en el sendero?",
+      "answer": "La ficha regional indica movilidad particular. Fije el regreso al contratar la ida desde el distrito."
+    },
+    "en": {
+      "overview": "The Huayanay forms these falls before joining the Huayobamba drainage. The direction of the flow helps explain the surrounding relief.",
+      "route": "Arrange transport in José Sabogal to reach the trail. Use the bank recommended locally and agree a pickup point for the return.",
+      "management": "The falls are part of José Sabogal’s rural landscape. Check with the community who maintains the trail and whether accompaniment is needed.",
+      "question": "Will I find return transport at the trail?",
+      "answer": "The regional guide lists private transport. Arrange the return when you book the outward ride from the district."
+    }
+  },
+  {
+    "slug": "cerro-el-milagrito",
+    "name": "Cerro El Milagrito",
+    "locality": "José Sabogal, San Marcos",
+    "area": "San Marcos",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/38",
+    "inventory": "",
+    "image": "/images/places/38.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/38",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "Un relieve policromado del Señor de los Milagros ocupa la cara del cerro. Las comunidades vecinas acuden por su valor devocional.",
+      "route": "Consulte el camino al relieve en José Sabogal. Acérquese de frente y deje espacio para quienes llegan a rezar.",
+      "management": "El relieve tiene uso devocional comunitario. Consulte en José Sabogal quién cuida el acceso y si coincide con una celebración.",
+      "question": "¿Qué detalle se pierde desde lejos?",
+      "answer": "El color se distingue desde abajo, pero el trabajo en relieve se lee mejor con luz lateral desde el sendero autorizado."
+    },
+    "en": {
+      "overview": "A coloured relief of the Lord of Miracles occupies the hillside face. Neighbouring communities visit it as a devotional site.",
+      "route": "Ask in José Sabogal for the path to the relief. Approach it from the front and leave room for worshippers.",
+      "management": "The relief is used for community worship. Ask in José Sabogal who looks after access and whether a celebration is scheduled.",
+      "question": "What detail is difficult to see from a distance?",
+      "answer": "The colour is visible from below, but side light reveals the carving more clearly from the designated path."
+    }
+  },
+  {
+    "slug": "cerro-chiclaito",
+    "name": "Cerro Chiclaito",
+    "locality": "Pedro Gálvez, San Marcos",
+    "area": "San Marcos",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/42",
+    "inventory": "",
+    "image": "/images/places/42.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/42",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "Desde este mirador se distinguen las tierras agrícolas del valle de San Marcos. Los ríos Huayobamba y Cacasén ayudan a orientarse entre las parcelas.",
+      "route": "Desde San Marcos confirme el comienzo del ascenso a pie. En la parte alta siga con la vista los cursos de agua y los límites de los campos.",
+      "management": "Es un mirador natural sobre el valle. Consulte en Pedro Gálvez el responsable del sendero y los pasos autorizados por terrenos de cultivo.",
+      "question": "¿Qué referencia del paisaje permite reconocer San Marcos?",
+      "answer": "Busque la sucesión de parcelas en el fondo del valle y los cursos de agua que las alimentan."
+    },
+    "en": {
+      "overview": "This viewpoint looks over the farmland of the San Marcos valley. The Huayobamba and Cacasén rivers help locate the fields in the landscape.",
+      "route": "In San Marcos confirm where the ascent begins. From higher ground trace the waterways and the boundaries between cultivated fields.",
+      "management": "This is a natural valley viewpoint. Ask in Pedro Gálvez who looks after the trail and which farm crossings are open.",
+      "question": "What landscape feature helps identify San Marcos?",
+      "answer": "Look for the patchwork of fields on the valley floor and the waterways feeding them."
+    }
+  },
+  {
+    "slug": "aguas-termales-de-aguas-calientes",
+    "name": "Aguas Termales de Aguas Calientes",
+    "locality": "La Grama, Eduardo Villanueva",
+    "area": "San Marcos",
+    "source": "https://destino.regioncajamarca.gob.pe/atractivo/45",
+    "inventory": "",
+    "image": "/images/places/45.webp",
+    "photoSource": "https://destino.regioncajamarca.gob.pe/atractivo/45",
+    "photoCredit": "Gobierno Regional de Cajamarca",
+    "es": {
+      "overview": "Este complejo termal está cerca del puente Crisnejas en la carretera de San Marcos a Cajabamba. Los pabellones separan los espacios de baño.",
+      "route": "Pida bajar en el desvío de Aguas Calientes y confirme la vuelta. Consulte en recepción qué pabellones están abiertos y dónde se pueden tomar fotos.",
+      "management": "Los pabellones de baño tienen acceso controlado. Verifique en recepción el operador, las condiciones de uso y la disponibilidad del día.",
+      "question": "¿Qué referencia debo dar al conductor?",
+      "answer": "Indique el complejo termal de Aguas Calientes, junto al corredor del puente Crisnejas, en el distrito Eduardo Villanueva."
+    },
+    "en": {
+      "overview": "This hot-spring complex lies near the Crisnejas bridge on the road from San Marcos to Cajabamba. Bathing areas are divided into pavilions.",
+      "route": "Ask for the Aguas Calientes turnoff and arrange the return. At reception check which pavilions are open and where photography is permitted.",
+      "management": "Access to the bathing pavilions is controlled. Verify the operator, booking conditions and day’s availability at reception.",
+      "question": "Which landmark should I give the driver?",
+      "answer": "Specify the Aguas Calientes thermal complex on the Crisnejas bridge corridor in the Eduardo Villanueva district."
+    }
+  },
+  {
+    "slug": "laguna-san-nicolas",
+    "name": "Laguna San Nicolás",
+    "locality": "Namora",
+    "area": "Namora · Llacanora · La Encañada",
+    "source": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=5677",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=5677",
+    "image": "/images/places/101.webp",
+    "photoSource": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=5677",
+    "photoCredit": "MINCETUR",
+    "es": {
+      "overview": "La laguna de Namora abre una vista del valle desde la orilla. La totora vincula el paisaje con las embarcaciones tradicionales de la zona.",
+      "route": "Llegue por Namora y pregunte por el acceso a San Nicolás. Recorra un tramo de orilla antes de decidir si contratar un paseo en embarcación.",
+      "management": "El inventario de MINCETUR identifica a la Asociación de Propietarios de la Laguna. Las condiciones de navegación se consultan con el prestador local.",
+      "question": "¿Hace falta navegar para ver la laguna?",
+      "answer": "La orilla ofrece vistas de la totora y el agua. Un paseo en embarcación es una actividad aparte."
+    },
+    "en": {
+      "overview": "Namora’s lake opens a view across the valley from its shores. The reeds connect the landscape to the traditional boats used locally.",
+      "route": "Approach via Namora and ask for the San Nicolás lakeshore. Walk part of the shore before deciding whether to hire a boat.",
+      "management": "MINCETUR names the lake owners’ association as administrator. Check boating arrangements with the local provider.",
+      "question": "Do I need to take a boat to see the lake?",
+      "answer": "The shore gives views of reeds and open water. Going out by boat is a separate activity."
+    }
+  },
+  {
+    "slug": "laguna-sulluscocha",
+    "name": "Laguna Sulluscocha",
+    "locality": "Llacanora",
+    "area": "Namora · Llacanora · La Encañada",
+    "source": "https://dircetur.regioncajamarca.gob.pe/media/portal/RMSTZ/documento/1407/PERTUR_Cajamarca_Versi%C3%B3n_Final.pdf",
+    "inventory": "",
+    "image": "",
+    "photoSource": "https://dircetur.regioncajamarca.gob.pe/media/portal/RMSTZ/documento/1407/PERTUR_Cajamarca_Versi%C3%B3n_Final.pdf",
+    "photoCredit": "MINCETUR",
+    "es": {
+      "overview": "La laguna se encuentra en la campiña de Llacanora. Desde la orilla se distinguen los cambios de vegetación entre el agua y las parcelas cultivadas.",
+      "route": "Sitúe Sulluscocha en el mapa antes de salir hacia Namora. Pregunte por el acceso peatonal permitido y fotografíe las orillas desde el camino.",
+      "management": "El paisaje lacustre limita con parcelas rurales. Confirme el paso con los residentes o propietarios que atienden la orilla elegida.",
+      "question": "¿Puedo rodear la laguna entera?",
+      "answer": "No dé por continuo el paso por la orilla. Regrese por el mismo acceso si encuentra parcelas cerradas."
+    },
+    "en": {
+      "overview": "The lake lies in the countryside of Llacanora. From its edge you can see the vegetation change between water and cultivated plots.",
+      "route": "Locate Sulluscocha on the map before heading towards Namora. Ask which shore approach is open to walkers and photograph the banks from the path.",
+      "management": "The lake borders rural plots. Confirm access with the residents or landowners at the particular stretch of shore you intend to visit.",
+      "question": "Can I walk all the way round the lake?",
+      "answer": "Do not assume the shoreline path continues all the way round. Retrace your steps if you reach enclosed fields."
+    }
+  },
+  {
+    "slug": "cataratas-de-llacanora",
+    "name": "Cataratas de Llacanora",
+    "locality": "Llacanora",
+    "area": "Namora · Llacanora · La Encañada",
+    "source": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=6248",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=6248",
+    "image": "/images/places/103.webp",
+    "photoSource": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=6248",
+    "photoCredit": "MINCETUR",
+    "es": {
+      "overview": "Las caídas interrumpen las quebradas de la campiña de Llacanora. El volumen de agua varía con las lluvias y cambia el aspecto de las paredes rocosas.",
+      "route": "Vaya primero al pueblo de Llacanora y consulte por el sendero de las cataratas. Acuerde el punto de retorno antes de entrar en la quebrada.",
+      "management": "MINCETUR registra a la Municipalidad Distrital de Llacanora como administradora de las cascadas. Consúltele si hay cierres tras lluvias.",
+      "question": "¿Conviene ir directamente al cauce en coche?",
+      "answer": "Vaya primero al pueblo para situar el sendero adecuado. El último tramo se recorre a pie según el acceso habilitado."
+    },
+    "en": {
+      "overview": "Waterfalls break the course of the ravines in the Llacanora countryside. Rainfall changes the flow and the appearance of the rock walls.",
+      "route": "Travel first to Llacanora village and ask for the waterfall path. Agree on a pickup point before entering the ravine.",
+      "management": "MINCETUR lists the Llacanora district municipality as administrator of the falls. Ask it about closures following rain.",
+      "question": "Should I drive straight to the stream?",
+      "answer": "Go to the village first to locate the appropriate trail. Walk the final section along the designated approach."
+    }
+  },
+  {
+    "slug": "ventanillas-de-combayo",
+    "name": "Ventanillas de Combayo",
+    "locality": "La Encañada",
+    "area": "Namora · Llacanora · La Encañada",
+    "source": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2298",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2298",
+    "image": "/images/places/104.webp",
+    "photoSource": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2298",
+    "photoCredit": "MINCETUR",
+    "es": {
+      "overview": "Una pared de roca conserva numerosas cavidades funerarias de contorno rectangular. La distancia entre grupos se distingue mejor desde la base de la ladera.",
+      "route": "Solicite el traslado a Combayo, distinto de Otuzco. En el caserío localice el paso autorizado y contemple el conjunto desde abajo.",
+      "management": "El cementerio rupestre está registrado por MINCETUR. Consulte en el control local quién atiende la visita y la protección de las cavidades.",
+      "question": "¿Cómo fotografiar los nichos sin acercarse a la roca?",
+      "answer": "Un encuadre desde la base permite comparar la profundidad de las sombras; use el zoom para aislar un grupo."
+    },
+    "en": {
+      "overview": "A rock face holds groups of rectangular burial cavities. Their spacing is easiest to see from below the slope.",
+      "route": "Arrange transport to Combayo, a separate site from Otuzco. Find the designated approach in the settlement and view the ensemble from below.",
+      "management": "MINCETUR records this rock-cut cemetery. Ask at the local access point who oversees visits and protection of the cavities.",
+      "question": "How can I photograph the niches without approaching the rock?",
+      "answer": "A view from below lets you compare the depth of the shadows. Use magnification to isolate a group."
+    }
+  },
+  {
+    "slug": "santuario-de-la-virgen-del-rosario-de-polloc",
+    "name": "Santuario de la Virgen del Rosario de Polloc",
+    "locality": "Polloc, La Encañada",
+    "area": "Namora · Llacanora · La Encañada",
+    "source": "https://www.gob.pe/institucion/municajamarca/noticias/592351-municipalidad-provincial-de-cajamarca-continua-con-impulso-turistico-en-la-provincia-de-cajamarca",
+    "inventory": "",
+    "image": "",
+    "photoSource": "https://www.gob.pe/institucion/municajamarca/noticias/592351-municipalidad-provincial-de-cajamarca-continua-con-impulso-turistico-en-la-provincia-de-cajamarca",
+    "photoCredit": "MINCETUR",
+    "es": {
+      "overview": "Los mosaicos dan al santuario de Polloc un interior de color intenso. La proximidad deja ver piezas individuales que a distancia forman escenas religiosas.",
+      "route": "Viaje por la ruta a La Encañada y pida el desvío de Polloc. Recorra el exterior antes de consultar el acceso al templo y el permiso para fotografiar.",
+      "management": "El santuario es un recinto de culto. La comunidad religiosa de Polloc orienta sobre celebraciones, ingreso y fotografía interior.",
+      "question": "¿Cómo se aprecian mejor los mosaicos?",
+      "answer": "Primero observe una escena completa desde el pasillo y luego, si está habilitado, examine el detalle de las piezas desde más cerca."
+    },
+    "en": {
+      "overview": "Mosaics lend Polloc’s sanctuary a richly coloured interior. Up close the individual pieces are visible, while from farther away they resolve into religious scenes.",
+      "route": "Take the La Encañada route and ask for the Polloc turnoff. Walk around the exterior before checking church access and photography rules.",
+      "management": "The sanctuary is a place of worship. The religious community in Polloc can advise on services, admission and interior photography.",
+      "question": "How should I look at the mosaics?",
+      "answer": "First take in an entire scene from the aisle. Where access permits, move closer to see the individual pieces."
+    }
+  },
+  {
+    "slug": "alameda-de-los-incas",
+    "name": "Alameda de los Incas",
+    "locality": "Complejo Qhapaq Ñan, Cajamarca",
+    "area": "Cajamarca",
+    "source": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14286",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14286",
+    "image": "/images/places/106.webp",
+    "photoSource": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14286",
+    "photoCredit": "MINCETUR",
+    "es": {
+      "overview": "Una hilera de catorce estatuas evoca a los gobernantes del Tahuantinsuyo. Es un paseo conmemorativo contemporáneo dentro del complejo Qhapaq Ñan.",
+      "route": "Desde la plaza tome un vehículo al complejo municipal. Recorra la alameda entre el coliseo y la municipalidad, leyendo los nombres bajo las estatuas.",
+      "management": "El inventario nacional identifica a la Municipalidad Provincial de Cajamarca como administradora de la alameda, un paseo público del complejo Qhapaq Ñan.",
+      "question": "¿Es un tramo antiguo del camino inca?",
+      "answer": "La alameda es un paseo escultórico contemporáneo. La referencia Qhapaq Ñan identifica aquí el complejo municipal."
+    },
+    "en": {
+      "overview": "A row of fourteen statues commemorates the rulers of Tawantinsuyu. This modern commemorative promenade lies in the Qhapaq Ñan complex.",
+      "route": "Ride from the square to the municipal complex. Walk the promenade between the arena and the municipal building, reading the names beneath the statues.",
+      "management": "The national inventory names the Cajamarca provincial municipality as administrator of this public promenade within the Qhapaq Ñan complex.",
+      "question": "Is this an ancient section of the Inca road?",
+      "answer": "The promenade is a modern sculpture walk. Here Qhapaq Ñan identifies the municipal complex."
+    }
+  },
+  {
+    "slug": "centro-cultural-miguel-espinach",
+    "name": "Centro Cultural Miguel Espinach",
+    "locality": "Centro histórico, Cajamarca",
+    "area": "Cajamarca",
+    "source": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12544",
+    "inventory": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12544",
+    "image": "/images/places/107.webp",
+    "photoSource": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12544",
+    "photoCredit": "MINCETUR",
+    "es": {
+      "overview": "La antigua casona fue sede municipal antes de su uso cultural. La portada de piedra ayuda a reconocer su escala doméstica dentro del centro histórico.",
+      "route": "Llegue a pie desde la plaza a la casona Espinach. Empiece en el portal y consulte la programación de salas en recepción.",
+      "management": "La Municipalidad Provincial de Cajamarca figura como administradora de la casona. La programación cultural determina el uso de sus salas.",
+      "question": "¿Hay una exposición permanente en todas las salas?",
+      "answer": "Consulte el programa de la jornada en recepción. Incluso con salas en montaje se puede observar la portada desde la calle."
+    },
+    "en": {
+      "overview": "This former mansion served as the municipal headquarters before becoming a cultural venue. Its stone doorway shows the domestic scale of the historic centre.",
+      "route": "Walk from the square to the Espinach mansion. Begin at its doorway and ask at reception which galleries are open.",
+      "management": "The Cajamarca provincial municipality is listed as administrator of the mansion. Its cultural programme determines how the rooms are used.",
+      "question": "Does every room have a permanent display?",
+      "answer": "Ask at reception for the day’s programme. Even during installation, the doorway can be viewed from the street."
+    }
+  }
+]

@@ -1,0 +1,28 @@
+---
+import places from '../data/places.json';
+interface Props { lang: 'es' | 'en' }
+const {lang}=Astro.props;
+const es=lang==='es';
+const base=es?'/lugares-cercanos/':'/en/nearby/';
+const regions=[...new Set(places.map(p=>p.area))];
+---
+<section id="excursiones" class="places" aria-labelledby="excursiones-title">
+  <p class="eyebrow">{es?'Desde la plaza':'From the square'}</p>
+  <h2 id="excursiones-title">{es?'Paseos y excursiones por Cajamarca':'Walks and excursions around Cajamarca'}</h2>
+  <p>{es?'Recorra primero el centro a pie. Para los pueblos y paisajes de otras provincias, elija un solo corredor por salida y reserve transporte de regreso.':'Explore the centre on foot first. For towns and landscapes in other provinces, choose one corridor per outing and arrange return transport.'}</p>
+  <div class="groups">{regions.map(area=><section>
+    <h3>{area}</h3>
+    <ul>{places.filter(p=>p.area===area).map(p=><li><a href={base+p.slug+'/'}>{p.name}</a></li>)}</ul>
+  </section>)}</div>
+</section>
+<style>
+  .places{max-width:74rem;margin:0 auto;padding:clamp(2rem,6vw,5rem) 5vw;color:var(--ink,#30251d)}
+  .places h2,.places h3{font-family:'Cormorant Garamond',Georgia,serif}
+  .places h2{font-size:clamp(2.4rem,5vw,4rem);line-height:1;margin:.65rem 0 1rem}
+  .places>p:not(.eyebrow){max-width:62ch}
+  .groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.25rem;margin-top:2rem}
+  .groups section{background:#f6eee1;border-top:3px solid #b84f2b;padding:1.35rem}
+  .groups h3{margin:0;font-size:1.65rem}
+  .groups ul{padding:0;list-style:none}
+  .groups a{display:block;color:#673d2f;padding:.35rem 0;text-decoration:underline;text-underline-offset:.17em}
+</style>
