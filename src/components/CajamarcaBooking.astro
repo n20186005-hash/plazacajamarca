@@ -1,0 +1,59 @@
+---
+const bookingUrl = "https://www.viator.com/tours/Cajamarca/Half-Day-Cajamarca-City-Tour/d28059-5363P18?pid=P00339361&mcid=42383&medium=link&campaign=plazacajamarca-city-tour";
+---
+<section class="city-tour" aria-labelledby="city-tour-title">
+  <h2 id="city-tour-title">Half-day private Cajamarca city tour</h2>
+  <p>About 3 hours with an English- or Spanish-speaking guide and pickup at participating hotels in central Cajamarca. The itinerary includes about 45 minutes at Plaza de Armas. Admission to the square is free for everyone, including visitors exploring on their own.</p>
+  <a class="booking-link" href={bookingUrl} rel="sponsored" aria-describedby="booking-disclosure">Book the Cajamarca city tour on Viator</a>
+  <p class="booking-note" id="booking-disclosure">Affiliate link. We may earn a commission if you book through this link.</p>
+  <p class="booking-note">Viator lists this tour as non-refundable, with no changes, and without wheelchair access. The displayed rates do not apply to Peruvian nationals or foreign visitors who have stayed in Peru for over 60 days. The local operator collects any applicable sales tax.</p>
+</section>
+
+<style>
+  .city-tour {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 38px clamp(20px, 4vw, 38px);
+  }
+  .city-tour h2 {
+    margin-bottom: 12px;
+    font: 600 clamp(32px, 4vw, 44px) / 1.08 var(--serif);
+  }
+  .city-tour p {
+    max-width: 68ch;
+  }
+  .booking-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 64px;
+    min-width: 280px;
+    max-width: 100%;
+    padding: 12px 20px;
+    background: var(--terracotta-dark);
+    color: var(--paper);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
+    text-decoration: none;
+  }
+  .booking-link:hover {
+    background: var(--ink);
+  }
+  .booking-link:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 4px;
+  }
+  .booking-note {
+    margin: 10px 0 0;
+    font-size: 15px;
+    color: var(--muted);
+  }
+  @media (max-width: 600px) {
+    .booking-link {
+      width: 100%;
+      min-width: 0;
+    }
+  }
+</style>
